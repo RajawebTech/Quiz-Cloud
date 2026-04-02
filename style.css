@@ -1,0 +1,45 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #1e1e2f, #3a3a5f);
+    font-family: 'Fira Code', monospace;
+    color: white;
+}
+
+.quiz-card {
+    width: 520px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+}
+
+.fade-in {
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+input[type="radio"] {
+    margin-right: 10px;
+    accent-color: #ff9800;
+}
+
+button {
+    border-radius: 10px !important;
+}
+
+.center-box {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
